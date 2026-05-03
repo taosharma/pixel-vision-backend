@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "uuid": "^8.1.0"
+    "uuid": "^14.0.0"
   }
 }
